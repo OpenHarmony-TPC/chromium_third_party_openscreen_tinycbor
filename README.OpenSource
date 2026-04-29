@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "Tiny CBOR",
+        "License": "MIT",
+        "License File": "LICENSE",
+        "Version Number": "0.6.0",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/external/github.com/intel/tinycbor.git@d393c16f3eb30d0c47e6f9d92db62272f0ec4dc7",
+        "Description": "第三方软件tinycbor，CBOR格式数据解析和生成库"
+    }
+]
